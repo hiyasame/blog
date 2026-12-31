@@ -708,6 +708,26 @@
       "realName": "Attention is all you need",
       "relativePath": "/Attention is all you need.md",
       "docPath": "./source/_posts"
+    },
+    {
+      "id": "Ota0d5nuXo6yoQxpwiXcsrDwn5c",
+      "doc_id": "Ota0d5nuXo6yoQxpwiXcsrDwn5c",
+      "updated": 1798738157000,
+      "properties": {
+        "title": "2026 年度总结",
+        "urlname": "Ota0d5nuXo6yoQxpwiXcsrDwn5c",
+        "date": "2026-12-31 00:24:40",
+        "updated": "2027-01-01 01:29:17",
+        "tags": [
+          "年度总结",
+          "总结",
+          "随笔"
+        ]
+      },
+      "catalog": [],
+      "realName": "2026 年度总结",
+      "relativePath": "/2026 年度总结.md",
+      "docPath": "./source/_posts"
     }
   ],
   "catalog": [
@@ -1141,6 +1161,18 @@
       "catalog": [],
       "has_child": false,
       "node_token": "AUMkwWT72iFDsNkFRcdcaGzEnjf",
+      "parent_node_token": ""
+    },
+    {
+      "doc_id": "Ota0d5nuXo6yoQxpwiXcsrDwn5c",
+      "id": "Ota0d5nuXo6yoQxpwiXcsrDwn5c",
+      "title": "2026 年度总结",
+      "createdAt": 1798647880000,
+      "updated": 1798738157000,
+      "updatedAt": 1798738157000,
+      "catalog": [],
+      "has_child": false,
+      "node_token": "KRWfwfyZfijtDCkB7h7c62F0nmf",
       "parent_node_token": ""
     }
   ]
